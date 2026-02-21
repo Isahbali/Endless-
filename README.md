@@ -13,4 +13,4 @@ Our vision is to create an open, permissionless system where innovation has no l
 Smart contracts (Solidity / Rust)
 Web3 integrations
 Decentralized storage solutions
-On-chain governance models
+On-chain governance model
