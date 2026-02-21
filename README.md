@@ -1,5 +1,5 @@
 Endless Protocol ♾️
-Endless Protocol is a decentralized infrastructure project designed to provide scalable, secure, and sustainable blockchain solutions for the next generation of Web3 applications.
+Endless Protocol is  decentralized infrastructure project designed to provide scalable, secure, and sustainable blockchain solutions for the next generation of Web3 applications.
 🌍 Overview
 Endless Protocol focuses on building a robust ecosystem that supports developers, creators, and communities by enabling seamless interaction across decentralized networks.
 Our vision is to create an open, permissionless system where innovation has no limits.
